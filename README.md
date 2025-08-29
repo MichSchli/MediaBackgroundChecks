@@ -31,14 +31,20 @@ If you used our dataset or code, please cite our paper as:
 
 
 ```
-@misc{schlichtkrull2024mediabackgroundchecks,
-      title={Generating Media Background Checks for Automated Source Critical Reasoning}, 
-      author={Michael Schlichtkrull},
-      year={2024},
-      eprint={2409.00781},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2409.00781}, 
+@inproceedings{schlichtkrull-2024-generating,
+    title = "Generating Media Background Checks for Automated Source Critical Reasoning",
+    author = "Schlichtkrull, Michael Sejr",
+    editor = "Al-Onaizan, Yaser  and
+      Bansal, Mohit  and
+      Chen, Yun-Nung",
+    booktitle = "Findings of the Association for Computational Linguistics: EMNLP 2024",
+    month = nov,
+    year = "2024",
+    address = "Miami, Florida, USA",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2024.findings-emnlp.283/",
+    doi = "10.18653/v1/2024.findings-emnlp.283",
+    pages = "4927--4947",
 }
 ```
 
